@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cached satellite data (will be regenerated)
+cached_locations/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+

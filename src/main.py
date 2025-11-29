@@ -7,7 +7,7 @@ ISS_URL = 'https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=tle'
 TIANGONG_URL = 'https://celestrak.org/NORAD/elements/gp.php?CATNR=48274&FORMAT=tle'
 BASE_DIRECTORY = Path(__file__).parent.parent
 ISS_FILE = BASE_DIRECTORY / "cached_locations" / "ISS.txt"
-TIANGONG_FILE = BASE_DIRECTORY / "cached_locations" / "TIANGONG.txt"
+TIANGONG_FILE = BASE_DIRECTORY / "cached_locations" / "Tiangong.txt"
 
 loadSatellite(ISS_URL, "ISS.txt")
 loadSatellite(TIANGONG_URL, "Tiangong.txt")
@@ -39,7 +39,7 @@ iss_icon_rotated = pygame.transform.rotate(iss_icon, 45)
 tiangong_icon_rotated = pygame.transform.rotate(tiangong_icon, 45)
 
 # Initialize font for name tags
-font = pygame.font.SysFont(str(ASSETS_DIR / "Outfit-Regular.ttf"), 26)
+font = pygame.font.Font(str(ASSETS_DIR / "Outfit-Regular.ttf"), 26)
 
 WHITE = (255, 255, 255)
 
